@@ -18,6 +18,7 @@ const staticRoutes = [
   "/datenschutz",
   "/agb",
   // Branchen-/SEO-Unterseiten
+  "/webdesign-duesseldorf",
   "/website-gastronomie-duesseldorf",
   "/restaurant-website-erstellen-lassen",
   "/imbiss-doener-website",

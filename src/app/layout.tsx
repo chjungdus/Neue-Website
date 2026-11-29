@@ -17,11 +17,11 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL("https://nexuzo.de"),
   title: {
-    default: "Nexuzo – Webdesign Agentur Düsseldorf",
+    default: "Webdesign Agentur Düsseldorf ab 199 € | Nexuzo",
     template: "%s | Nexuzo",
   },
   description:
-    "Webdesign aus Düsseldorf für Gastronomie & lokale Betriebe. Websites ab 199 €, online in 1–2 Wochen. Kostenlose Probe-Website – Sie zahlen erst, wenn sie Ihnen gefällt.",
+    "Webdesign aus Düsseldorf für Gastronomie & lokale Betriebe: Festpreis ab 199 €, online in 1–2 Wochen. Kostenlose Probe-Website, Zahlung erst nach Freigabe.",
   keywords: ["Webdesign", "Website erstellen lassen", "Gastronomie", "Restaurant-Website", "Online-Shop", "SEO", "Düsseldorf"],
   alternates: { canonical: "/" },
   openGraph: {
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     locale: "de_DE",
     siteName: "Nexuzo",
     url: "https://nexuzo.de",
-    title: "Nexuzo – Webdesign Agentur Düsseldorf",
+    title: "Webdesign Agentur Düsseldorf ab 199 € | Nexuzo",
     description:
       "Websites ab 199 €, online in 1–2 Wochen. Kostenlose Probe-Website – Sie zahlen erst, wenn sie Ihnen gefällt.",
     images: [{ url: "/logo/nexuzo.png", alt: "Nexuzo" }],
@@ -56,6 +56,7 @@ const organizationLd = {
     addressCountry: "DE",
   },
   areaServed: { "@type": "City", name: "Düsseldorf" },
+  sameAs: ["https://www.instagram.com/nexuzowebdesign/", "https://tiktok.com/@nexuzo.de"],
   openingHoursSpecification: {
     "@type": "OpeningHoursSpecification",
     dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],

@@ -363,6 +363,63 @@ export const seoPages: SeoPage[] = [
       "datePublished": "2026-10-20",
       "dateModified": "2026-10-20"
     }
+  },
+  {
+    "slug": "webdesign-duesseldorf",
+    "title": "Webdesign Düsseldorf: Festpreis ab 199 € | Nexuzo",
+    "description": "Webdesign aus Düsseldorf zum Festpreis ab 199 €: individuell gestaltet, online in 1–2 Wochen. Kostenlose Probe-Website, Zahlung erst nach Freigabe.",
+    "crumb": "Webdesign Düsseldorf",
+    "eyebrow": "Webdesign Düsseldorf",
+    "h1": "Webdesign in Düsseldorf: Ihre Website zum Festpreis",
+    "lead": "Wir sind ein kleines Webdesign-Team aus Düsseldorf. Wir gestalten und programmieren Websites für lokale Betriebe, ohne Baukasten, zum Festpreis ab 199 € und online in 1–2 Wochen.",
+    "steps": [
+      {
+        "title": "Kennenlernen",
+        "text": "Wir kommen bei Ihnen vorbei oder sprechen per Telefon bzw. WhatsApp. Sie erzählen, was Ihre Kunden auf der Website finden sollen."
+      },
+      {
+        "title": "Probe-Website",
+        "text": "Wir bauen vorab eine kostenlose, unverbindliche Probe-Website mit Ihren echten Inhalten. So sehen Sie das Ergebnis, bevor Sie sich entscheiden."
+      },
+      {
+        "title": "Feinschliff",
+        "text": "Sie sagen, was geändert werden soll. Wir passen Texte, Bilder und Aufbau an, bis es stimmt. Bezahlt wird erst, wenn Ihnen die Website gefällt."
+      },
+      {
+        "title": "Live & übergeben",
+        "text": "Wir richten Domain, Hosting und SSL ein und übergeben alle Zugänge."
+      }
+    ],
+    "priceIntro": "Unsere Festpreise sind einmalig und ohne versteckte Kosten. Welches Paket passt, hängt von der Zahl der Seiten und den Funktionen ab. Eine Einordnung für Gastronomie finden Sie im <a href=\"/ratgeber/was-kostet-eine-restaurant-website\">Kosten-Ratgeber</a>.",
+    "faq": [
+      {
+        "q": "Was kostet Webdesign in Düsseldorf bei Nexuzo?",
+        "a": "Unsere Festpreise beginnen bei 199 € für das Starter-Paket (1–3 Seiten). Pro gibt es ab 399 €, Premium ab 699 € und Komplett ab 899 €. Alle Preise ohne MwSt., gemäß § 19 UStG wird keine Umsatzsteuer berechnet."
+      },
+      {
+        "q": "Wie lange dauert es, bis meine Website online ist?",
+        "a": "In der Regel 1–2 Wochen, bei allen Paketen. Voraussetzung ist, dass Texte, Fotos und Infos wie Leistungen oder Öffnungszeiten vorliegen. Dabei helfen wir gern."
+      },
+      {
+        "q": "Muss ich vorab bezahlen?",
+        "a": "Nein. Wir bauen zuerst eine kostenlose, unverbindliche Probe-Website. Bezahlt wird erst, wenn sie Ihnen gefällt. Gefällt sie Ihnen nicht, zahlen Sie nichts."
+      },
+      {
+        "q": "Arbeiten Sie mit einem Baukasten oder Vorlagen?",
+        "a": "Nein. Jede Website wird für den jeweiligen Betrieb gestaltet und programmiert. Das macht sie schnell und übersichtlich."
+      },
+      {
+        "q": "Kommen Sie auch persönlich vorbei?",
+        "a": "Ja, in Düsseldorf kommen wir gern zu Ihnen in den Betrieb. Das Gespräch ist unverbindlich."
+      },
+      {
+        "q": "Was passiert nach dem Launch?",
+        "a": "Sie erhalten je nach Paket 30 Tage bis 12 Monate Support. Für Hosting, Domain und laufende Änderungen gibt es Pflegepakete ab 19 € pro Monat, monatlich kündbar."
+      }
+    ],
+    "ctaTitle": "Sehen Sie Ihre Website, bevor Sie zahlen",
+    "ctaText": "Schreiben Sie uns kurz, wie Ihr Betrieb heißt und was Sie anbieten. Wir melden uns und besprechen, wie Ihre Probe-Website aussehen kann.",
+    "html": "<div class=\"container prose\">\n<h2>Webdesign aus Düsseldorf, ohne Baukasten</h2>\n<p>Als Webdesigner in Düsseldorf bauen wir Websites für lokale Betriebe: Gastronomie, Dienstleister und Selbstständige. Jede Seite wird für den jeweiligen Betrieb gestaltet und programmiert, nicht aus einer fertigen Vorlage zusammengeklickt. Das hält sie schnell auf dem Handy und übersichtlich für Ihre Kunden.</p>\n<p>Weil wir aus Düsseldorf kommen, kommen wir gern persönlich bei Ihnen vorbei. Das Gespräch ist unverbindlich.</p>\n<h2>Website erstellen lassen: Das bekommen Sie</h2>\n<ul>\n<li><strong>Individuelles Design</strong> und für das Smartphone optimiert.</li>\n<li><strong>Kostenlose Probe-Website</strong> vorab. Sie sehen das Ergebnis, bevor Sie bezahlen.</li>\n<li><strong>Kontaktformular</strong> und eine Grundstruktur für Google. Im Pro-Paket ein umfassendes SEO-Paket und eingebundene Besucherstatistiken.</li>\n<li><strong>Festpreis ab 199 €</strong>, online in 1–2 Wochen.</li>\n<li><strong>Support nach dem Launch</strong>, je nach Paket 30 Tage bis 12 Monate.</li>\n<li><strong>Hosting, Domain und SSL</strong> in unseren Pflegepaketen ab 19 € pro Monat.</li>\n</ul>\n<h2>Für welche Betriebe wir bauen</h2>\n</div><div class=\"container\">\n<div class=\"grid\">\n<div class=\"card\"><span class=\"tag\">Gastronomie</span><h3><a href=\"/website-gastronomie-duesseldorf\">Webdesign Gastronomie</a></h3><p>Speisekarte, Öffnungszeiten, Anfahrt und Anruf-Button für Restaurant, Café, Imbiss und Foodtruck.</p></div>\n<div class=\"card\"><span class=\"tag\">Restaurant</span><h3><a href=\"/restaurant-website-erstellen-lassen\">Restaurant-Website</a></h3><p>Speisekarte, Reservierung per Anruf oder WhatsApp und der direkte Weg zu Ihnen.</p></div>\n<div class=\"card\"><span class=\"tag\">Imbiss</span><h3><a href=\"/imbiss-doener-website\">Imbiss, Döner &amp; Kiosk</a></h3><p>Kompakte Seite mit Karte, Preisen und Vorbestellung per Telefon.</p></div>\n<div class=\"card\"><span class=\"tag\">Foodtruck</span><h3><a href=\"/foodtruck-website\">Foodtruck-Website</a></h3><p>Standort, Öffnungszeiten und Vorbestellung für Ihren Truck.</p></div>\n</div>\n</div><div class=\"container prose\" style=\"margin-top:28px\">\n<h2>Webdesign, Webdesigner oder Webagentur?</h2>\n<p>Wer eine Website braucht, sucht oft nach &bdquo;Webdesign Düsseldorf&ldquo;, &bdquo;Webdesigner Düsseldorf&ldquo; oder &bdquo;Website erstellen lassen&ldquo;. Gemeint ist meist dasselbe: Jemand soll die Seite planen, gestalten und online bringen. Bei uns bekommen Sie das aus einer Hand, vom ersten Gespräch bis zur Übergabe der Zugänge, zu einem Preis, den Sie vorher kennen.</p>\n</div>"
   }
 ]
 
@@ -373,6 +430,7 @@ export function getSeoPage(slug: string): SeoPage {
 }
 
 export const seoLinks: { href: string; label: string }[] = [
+  { href: "/webdesign-duesseldorf", label: "Webdesign Düsseldorf" },
   { href: "/website-gastronomie-duesseldorf", label: "Webdesign Gastronomie Düsseldorf" },
   { href: "/restaurant-website-erstellen-lassen", label: "Restaurant-Website" },
   { href: "/imbiss-doener-website", label: "Imbiss, Döner & Kiosk" },
