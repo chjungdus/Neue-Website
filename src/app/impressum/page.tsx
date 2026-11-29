@@ -4,7 +4,8 @@ import { ArrowLeft } from "lucide-react"
 
 export const metadata: Metadata = {
   title: "Impressum",
-  description: "Impressum und Anbieterkennzeichnung gemäß § 5 DDG.",
+  description: "Impressum von Nexuzo, Webdesign aus Düsseldorf: Anbieterkennzeichnung gemäß § 5 DDG mit Anschrift und Kontakt.",
+  alternates: { canonical: "/impressum" },
 }
 
 export default function ImpressumPage() {

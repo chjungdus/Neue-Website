@@ -3,8 +3,9 @@ import Link from "next/link"
 import { ArrowLeft } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "AGB",
-  description: "Allgemeine Geschäftsbedingungen von Nexuzo.",
+  title: "AGB – Allgemeine Geschäftsbedingungen",
+  description: "Allgemeine Geschäftsbedingungen von Nexuzo für Webdesign-Aufträge: Leistungsumfang, Korrekturrunden, Vergütung und Zahlung nach Freigabe.",
+  alternates: { canonical: "/agb" },
 }
 
 function Section({ num, title, children }: { num: string; title: string; children: React.ReactNode }) {

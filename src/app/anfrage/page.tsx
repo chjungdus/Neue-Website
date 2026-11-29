@@ -6,7 +6,8 @@ import FadeIn from "@/components/ui/fade-in"
 
 export const metadata: Metadata = {
   title: "Kostenlos anfragen",
-  description: "Erzählen Sie uns von Ihrem Projekt. Kostenlos, unverbindlich, Antwort innerhalb von 24h.",
+  description: "Website anfragen bei Nexuzo in Düsseldorf: Projekt kurz beschreiben, kostenlose Probe-Website erhalten. Unverbindlich, Antwort innerhalb von 24 Stunden.",
+  alternates: { canonical: "/anfrage" },
 }
 
 export default function AnfragePage() {

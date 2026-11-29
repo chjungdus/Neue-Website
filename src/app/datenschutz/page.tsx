@@ -4,7 +4,8 @@ import { ArrowLeft } from "lucide-react"
 
 export const metadata: Metadata = {
   title: "Datenschutzerklärung",
-  description: "Informationen zum Datenschutz gemäß DSGVO auf der Website von Nexuzo.",
+  description: "Datenschutzerklärung von Nexuzo: welche Daten diese Website verarbeitet, wofür und welche Rechte Sie nach der DSGVO haben.",
+  alternates: { canonical: "/datenschutz" },
 }
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {

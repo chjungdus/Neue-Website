@@ -23,12 +23,10 @@ export const metadata: Metadata = {
   description:
     "Webdesign aus Düsseldorf für Gastronomie & lokale Betriebe: Festpreis ab 199 €, online in 1–2 Wochen. Kostenlose Probe-Website, Zahlung erst nach Freigabe.",
   keywords: ["Webdesign", "Website erstellen lassen", "Gastronomie", "Restaurant-Website", "Online-Shop", "SEO", "Düsseldorf"],
-  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "de_DE",
     siteName: "Nexuzo",
-    url: "https://nexuzo.de",
     title: "Webdesign Agentur Düsseldorf ab 199 € | Nexuzo",
     description:
       "Websites ab 199 €, online in 1–2 Wochen. Kostenlose Probe-Website – Sie zahlen erst, wenn sie Ihnen gefällt.",

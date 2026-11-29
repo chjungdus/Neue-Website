@@ -54,6 +54,14 @@ export default function PortfolioPage() {
       <section className="py-16 md:py-20 bg-[#0a0a0f]/[0.03]">
         <div className="max-w-6xl mx-auto px-6">
           <ReferencesGallery />
+          <p className="mt-10 text-sm text-[#0a0a0f]/55">
+            Projektberichte:{" "}
+            <Link href="/portfolio/milonga-arg" className="text-[#0066FF] font-semibold hover:underline">Milonga Food Truck</Link>
+            {" · "}
+            <Link href="/portfolio/limpiezas-el-valle" className="text-[#0066FF] font-semibold hover:underline">Limpiezas El Valle</Link>
+            {" · "}
+            <Link href="/portfolio/cafethiopia" className="text-[#0066FF] font-semibold hover:underline">Caféthiopia</Link>
+          </p>
         </div>
       </section>
 

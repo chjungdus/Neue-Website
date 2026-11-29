@@ -10,7 +10,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const project = mockProjects.find((p) => p.slug === slug)
   if (!project) return { title: "Projekt nicht gefunden" }
-  return { title: project.title, description: project.description }
+  return {
+    title: `${project.title}: Website-Projekt`,
+    description: `${project.description} So haben wir die Website umgesetzt: Ziele, Aufbau und Ergebnis.`,
+    alternates: { canonical: `/portfolio/${project.slug}` },
+  }
 }
 
 export async function generateStaticParams() {
