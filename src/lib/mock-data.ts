@@ -43,4 +43,18 @@ export const mockProjects: PortfolioProject[] = [
     featured: true,
     created_at: "2025-05-20",
   },
+  {
+    id: "4",
+    title: "Essah Urfa Lahmacun",
+    slug: "essah-urfa-lahmacun",
+    description: "Lahmacun-Laden in Düsseldorf-Wersten. Speisekarte, drei Sprachen, Ratgeber für Google.",
+    long_description:
+      "Website für einen Lahmacun-Laden in Düsseldorf-Wersten mit kompletter Speisekarte, Versionen auf Deutsch, Englisch und Türkisch und Ratgeberseiten zu Lahmacun und Pide.",
+    tags: ["Restaurant", "SEO", "Webdesign"],
+    client: "Essah Urfa Lahmacun",
+    url: "https://essah-urfa.de/",
+    image_url: "/referenzen/essah.webp",
+    featured: true,
+    created_at: "2026-07-09",
+  },
 ]

@@ -61,6 +61,8 @@ export default function PortfolioPage() {
             <Link href="/portfolio/limpiezas-el-valle" className="text-[#0066FF] font-semibold hover:underline">Limpiezas El Valle</Link>
             {" · "}
             <Link href="/portfolio/cafethiopia" className="text-[#0066FF] font-semibold hover:underline">Caféthiopia</Link>
+            {" · "}
+            <Link href="/portfolio/essah-urfa-lahmacun" className="text-[#0066FF] font-semibold hover:underline">Essah Urfa Lahmacun</Link>
           </p>
         </div>
       </section>
