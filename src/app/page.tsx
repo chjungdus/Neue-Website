@@ -11,6 +11,7 @@ import About from "@/components/home/about"
 import Testimonials from "@/components/home/testimonials"
 import FAQSection from "@/components/home/faq-section"
 import CTA from "@/components/home/cta"
+import BranchenLinks from "@/components/home/branchen-links"
 
 // Funnel, in der Reihenfolge, wie ein Besucher fragen würde:
 // Hook (Hero) → Warum bringt meine Seite nichts? (Problem) → Was bekomme ich?
@@ -33,6 +34,7 @@ export default function HomePage() {
       <Process />
       <About />
       <Testimonials />
+      <BranchenLinks />
       <FAQSection />
       <CTA />
     </>
