@@ -19,6 +19,7 @@ const staticRoutes = [
   "/agb",
   // Branchen-/SEO-Unterseiten
   "/webdesign-duesseldorf",
+  "/empfehlen",
   "/website-gastronomie-duesseldorf",
   "/restaurant-website-erstellen-lassen",
   "/imbiss-doener-website",
