@@ -38,9 +38,11 @@ const headline = [
 ]
 
 const ease = [0.22, 1, 0.36, 1] as const
+// Ohne Ausblenden: der Hero-Text ist das größte Element beim Laden (LCP).
+// Mit opacity 0 würde er erst nach dem JavaScript sichtbar.
 const rise = {
-  hidden: { opacity: 0, y: 18 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.6, ease } },
+  hidden: { y: 18 },
+  show: { y: 0, transition: { duration: 0.6, ease } },
 }
 const word = {
   hidden: { opacity: 0, y: 26, filter: "blur(8px)" },

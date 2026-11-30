@@ -72,7 +72,7 @@ export default function ShaderBackground({ className = "", tone = "dark" }: { cl
     if (!canvas) return
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches
 
-    const gl = canvas.getContext("webgl", { antialias: true, alpha: false })
+    const gl = canvas.getContext("webgl", { antialias: false, alpha: false, powerPreference: "low-power" })
     if (!gl) return // CSS fallback stays visible
 
     const compile = (type: number, src: string) => {
@@ -111,33 +111,52 @@ export default function ShaderBackground({ className = "", tone = "dark" }: { cl
     }
     window.addEventListener("pointermove", onMove)
 
+    // Weiches Rauschen: 1x-Auflösung sieht gleich aus, kostet aber nur ein
+    // Viertel der GPU-Arbeit von 2x. Größe per ResizeObserver statt in jedem
+    // Frame clientWidth zu lesen (das erzwingt sonst ständig Layout).
     const resize = () => {
-      const dpr = Math.min(window.devicePixelRatio || 1, 2)
-      const w = canvas.clientWidth * dpr
-      const h = canvas.clientHeight * dpr
+      const w = Math.max(1, Math.round(canvas.clientWidth))
+      const h = Math.max(1, Math.round(canvas.clientHeight))
       if (canvas.width !== w || canvas.height !== h) {
         canvas.width = w
         canvas.height = h
       }
       gl.viewport(0, 0, canvas.width, canvas.height)
     }
+    resize()
+    const ro = new ResizeObserver(resize)
+    ro.observe(canvas)
 
     let raf = 0
+    let visible = true
     const start = performance.now()
     const render = (now: number) => {
-      resize()
+      raf = 0
       mouse.x += (target.x - mouse.x) * 0.05
       mouse.y += (target.y - mouse.y) * 0.05
       gl.uniform2f(uRes, canvas.width, canvas.height)
       gl.uniform1f(uTime, reduce ? 8 : (now - start) / 1000)
       gl.uniform2f(uMouse, mouse.x, mouse.y)
       gl.drawArrays(gl.TRIANGLES, 0, 3)
-      if (!reduce) raf = requestAnimationFrame(render)
+      if (!reduce && visible && !document.hidden) raf = requestAnimationFrame(render)
     }
+    const kick = () => {
+      if (!raf && visible && !document.hidden) raf = requestAnimationFrame(render)
+    }
+    // Nur animieren, solange der Bereich im Bild und der Tab sichtbar ist.
+    const io = new IntersectionObserver(([e]) => {
+      visible = e.isIntersecting
+      if (visible) kick()
+    })
+    io.observe(canvas)
+    document.addEventListener("visibilitychange", kick)
     raf = requestAnimationFrame(render)
 
     return () => {
-      cancelAnimationFrame(raf)
+      if (raf) cancelAnimationFrame(raf)
+      ro.disconnect()
+      io.disconnect()
+      document.removeEventListener("visibilitychange", kick)
       window.removeEventListener("pointermove", onMove)
     }
   }, [t])
