@@ -12,6 +12,7 @@ import Testimonials from "@/components/home/testimonials"
 import FAQSection from "@/components/home/faq-section"
 import CTA from "@/components/home/cta"
 import BranchenLinks from "@/components/home/branchen-links"
+import { ogFor } from "@/lib/og"
 
 // Funnel, in der Reihenfolge, wie ein Besucher fragen würde:
 // Hook (Hero) → Warum bringt meine Seite nichts? (Problem) → Was bekomme ich?
@@ -19,6 +20,12 @@ import BranchenLinks from "@/components/home/branchen-links"
 // (Vergleich) → Wie läuft es ab? → Wer seid ihr? → Stimme → Einwände (FAQ) → Kontakt
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
+  openGraph: ogFor({
+    title: "Webdesign Agentur Düsseldorf ab 199 € | Nexuzo",
+    description:
+      "Websites ab 199 €, online in 1–2 Wochen. Kostenlose Probe-Website – Sie zahlen erst, wenn sie Ihnen gefällt.",
+    url: "/",
+  }),
 }
 
 export default function HomePage() {

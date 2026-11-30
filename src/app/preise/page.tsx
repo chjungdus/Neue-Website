@@ -2,18 +2,19 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { Check, ArrowRight, Shield, RefreshCw, CreditCard, Building, Clock, Wallet, ShoppingBag } from "lucide-react"
 import { packages, carePackages, VAT_NOTE, PAYMENT_NOTE, SHOP_NOTE, DELIVERY_TIME } from "@/lib/site"
+import { ogFor } from "@/lib/og"
 
 export const metadata: Metadata = {
   title: "Preise – Festpreise ab 199 €, online in 1–2 Wochen",
   description:
-    "Website-Pakete ab 199 €: Starter, Pro, Premium und Komplett (899 € inkl. Online-Shop). Ohne MwSt. (§ 19 UStG), online in 1–2 Wochen, Zahlung erst nach Probe-Website.",
+    "Website-Pakete ab 199 €: Starter, Pro, Premium und Komplett mit Online-Shop (899 €). Online in 1–2 Wochen, Zahlung erst nach Probe-Website.",
   alternates: { canonical: "/preise" },
-  openGraph: {
+  openGraph: ogFor({
     title: "Preise – Festpreise ab 199 € | Nexuzo",
     description:
       "Website-Pakete ab 199 €, Pflege inkl. Hosting & Domain ab 19 €/Monat. Ohne MwSt., online in 1–2 Wochen.",
     url: "/preise",
-  },
+  }),
 }
 
 const paymentMethods = [

@@ -27,7 +27,7 @@ export const branchen: Branche[] = [
   {
     slug: "restaurant-gastronomie",
     name: "Restaurants & Gastronomie",
-    metaTitle: "Website für Restaurants, Cafés und Foodtrucks in Düsseldorf",
+    metaTitle: "Website für Restaurants, Cafés und Foodtrucks",
     metaDescription:
       "Restaurant-Website mit Speisekarte, Öffnungszeiten und Reservierung, die auf dem Handy funktioniert. Festpreis ab 199 €, bezahlt wird nach Freigabe.",
     eyebrow: "Webdesign für Gastronomie",

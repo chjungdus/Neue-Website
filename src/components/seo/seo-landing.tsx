@@ -13,6 +13,7 @@ import {
   SHOP_NOTE,
   DELIVERY_TIME,
 } from "@/lib/site"
+import { ogFor } from "@/lib/og"
 
 // The confirmed client references shown on every branch page.
 const REFERENCE_LABELS = ["Milonga Food Truck", "Caféthiopia", "Limpiezas El Valle"]
@@ -28,15 +29,7 @@ export function seoMetadata(slug: string): Metadata {
     title: { absolute: page.title },
     description: page.description,
     alternates: { canonical: url },
-    openGraph: {
-      type: page.article ? "article" : "website",
-      locale: "de_DE",
-      siteName: "Nexuzo",
-      title: page.title,
-      description: page.description,
-      url,
-      images: [{ url: "/logo/nexuzo.png", alt: "Nexuzo" }],
-    },
+    openGraph: ogFor({ title: page.title, description: page.description, url, article: Boolean(page.article) }),
   }
 }
 

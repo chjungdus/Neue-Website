@@ -6,6 +6,7 @@ import FadeIn from "@/components/ui/fade-in"
 import { WhatsAppIcon } from "@/components/home/hero"
 import { branchen, getBranche } from "@/lib/branchen"
 import { references } from "@/lib/references"
+import { ogFor } from "@/lib/og"
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -23,6 +24,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: branche.metaTitle,
     description: branche.metaDescription,
     alternates: { canonical: `/webdesign/${branche.slug}` },
+    openGraph: ogFor({
+      title: `${branche.metaTitle} | Nexuzo`,
+      description: branche.metaDescription,
+      url: `/webdesign/${branche.slug}`,
+    }),
   }
 }
 

@@ -6,6 +6,7 @@ import Footer from "@/components/layout/footer"
 import ScrollToTop from "@/components/ui/scroll-to-top"
 import ScrollProgress from "@/components/ui/scroll-progress"
 import MotionProvider from "@/components/ui/motion-provider"
+import { baseOpenGraph } from "@/lib/og"
 
 // One family for everything: Plus Jakarta Sans, a modern geometric grotesk.
 const jakarta = Plus_Jakarta_Sans({
@@ -23,15 +24,9 @@ export const metadata: Metadata = {
   description:
     "Webdesign aus Düsseldorf für Gastronomie & lokale Betriebe: Festpreis ab 199 €, online in 1–2 Wochen. Kostenlose Probe-Website, Zahlung erst nach Freigabe.",
   keywords: ["Webdesign", "Website erstellen lassen", "Gastronomie", "Restaurant-Website", "Online-Shop", "SEO", "Düsseldorf"],
-  openGraph: {
-    type: "website",
-    locale: "de_DE",
-    siteName: "Nexuzo",
-    title: "Webdesign Agentur Düsseldorf ab 199 € | Nexuzo",
-    description:
-      "Websites ab 199 €, online in 1–2 Wochen. Kostenlose Probe-Website – Sie zahlen erst, wenn sie Ihnen gefällt.",
-    images: [{ url: "/logo/nexuzo.png", alt: "Nexuzo" }],
-  },
+  // Ohne Titel: Unterseiten ohne eigenes openGraph sollen nicht den
+  // Startseiten-Titel erben (Netzwerke nehmen dann den <title>).
+  openGraph: baseOpenGraph,
 }
 
 // Firmendaten für Google (LocalBusiness). Adresse wie im Impressum.
