@@ -25,6 +25,9 @@ const staticRoutes = [
   "/foodtruck-website",
   "/cafe-friseur-website",
   "/ratgeber/was-kostet-eine-restaurant-website",
+  "/ratgeber/speisekarte-online-stellen",
+  "/ratgeber/google-unternehmensprofil-restaurant",
+  "/website-check",
 ]
 
 export default function sitemap(): MetadataRoute.Sitemap {

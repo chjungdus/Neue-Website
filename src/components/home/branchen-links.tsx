@@ -51,6 +51,21 @@ const links = [
     title: "Ratgeber: Was kostet eine Restaurant-Website?",
     body: "Preise, Laufzeiten und worauf Sie achten sollten.",
   },
+  {
+    href: "/website-check",
+    title: "Kostenloser Website-Check",
+    body: "In Sekunden sehen, ob Ihre Seite fürs Handy taugt und bei Google ankommt.",
+  },
+  {
+    href: "/ratgeber/speisekarte-online-stellen",
+    title: "Ratgeber: Speisekarte online stellen",
+    body: "HTML statt PDF, Google-Profil und QR-Code am Tisch.",
+  },
+  {
+    href: "/ratgeber/google-unternehmensprofil-restaurant",
+    title: "Ratgeber: Google-Profil für Restaurants",
+    body: "Einrichten, bestätigen und Bewertungen bekommen.",
+  },
 ]
 
 export default function BranchenLinks() {

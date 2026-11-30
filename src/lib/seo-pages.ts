@@ -420,6 +420,120 @@ export const seoPages: SeoPage[] = [
     "ctaTitle": "Sehen Sie Ihre Website, bevor Sie zahlen",
     "ctaText": "Schreiben Sie uns kurz, wie Ihr Betrieb heißt und was Sie anbieten. Wir melden uns und besprechen, wie Ihre Probe-Website aussehen kann.",
     "html": "<div class=\"container prose\">\n<h2>Webdesign aus Düsseldorf, ohne Baukasten</h2>\n<p>Als Webdesigner in Düsseldorf bauen wir Websites für lokale Betriebe: Gastronomie, Dienstleister und Selbstständige. Jede Seite wird für den jeweiligen Betrieb gestaltet und programmiert, nicht aus einer fertigen Vorlage zusammengeklickt. Das hält sie schnell auf dem Handy und übersichtlich für Ihre Kunden.</p>\n<p>Weil wir aus Düsseldorf kommen, kommen wir gern persönlich bei Ihnen vorbei. Das Gespräch ist unverbindlich.</p>\n<h2>Website erstellen lassen: Das bekommen Sie</h2>\n<ul>\n<li><strong>Individuelles Design</strong> und für das Smartphone optimiert.</li>\n<li><strong>Kostenlose Probe-Website</strong> vorab. Sie sehen das Ergebnis, bevor Sie bezahlen.</li>\n<li><strong>Kontaktformular</strong> und eine Grundstruktur für Google. Im Pro-Paket ein umfassendes SEO-Paket und eingebundene Besucherstatistiken.</li>\n<li><strong>Festpreis ab 199 €</strong>, online in 1–2 Wochen.</li>\n<li><strong>Support nach dem Launch</strong>, je nach Paket 30 Tage bis 12 Monate.</li>\n<li><strong>Hosting, Domain und SSL</strong> in unseren Pflegepaketen ab 19 € pro Monat.</li>\n</ul>\n<h2>Für welche Betriebe wir bauen</h2>\n</div><div class=\"container\">\n<div class=\"grid\">\n<div class=\"card\"><span class=\"tag\">Gastronomie</span><h3><a href=\"/website-gastronomie-duesseldorf\">Webdesign Gastronomie</a></h3><p>Speisekarte, Öffnungszeiten, Anfahrt und Anruf-Button für Restaurant, Café, Imbiss und Foodtruck.</p></div>\n<div class=\"card\"><span class=\"tag\">Restaurant</span><h3><a href=\"/restaurant-website-erstellen-lassen\">Restaurant-Website</a></h3><p>Speisekarte, Reservierung per Anruf oder WhatsApp und der direkte Weg zu Ihnen.</p></div>\n<div class=\"card\"><span class=\"tag\">Imbiss</span><h3><a href=\"/imbiss-doener-website\">Imbiss, Döner &amp; Kiosk</a></h3><p>Kompakte Seite mit Karte, Preisen und Vorbestellung per Telefon.</p></div>\n<div class=\"card\"><span class=\"tag\">Foodtruck</span><h3><a href=\"/foodtruck-website\">Foodtruck-Website</a></h3><p>Standort, Öffnungszeiten und Vorbestellung für Ihren Truck.</p></div>\n</div>\n</div><div class=\"container prose\" style=\"margin-top:28px\">\n<h2>Webdesign, Webdesigner oder Webagentur?</h2>\n<p>Wer eine Website braucht, sucht oft nach &bdquo;Webdesign Düsseldorf&ldquo;, &bdquo;Webdesigner Düsseldorf&ldquo; oder &bdquo;Website erstellen lassen&ldquo;. Gemeint ist meist dasselbe: Jemand soll die Seite planen, gestalten und online bringen. Bei uns bekommen Sie das aus einer Hand, vom ersten Gespräch bis zur Übergabe der Zugänge, zu einem Preis, den Sie vorher kennen.</p>\n</div>"
+  },
+  {
+    "slug": "ratgeber/speisekarte-online-stellen",
+    "title": "Speisekarte online stellen: So finden Gäste sie | Ratgeber",
+    "description": "Speisekarte online stellen, aber richtig: HTML statt PDF, Google-Unternehmensprofil, QR-Code am Tisch und Pflege. Praktische Anleitung für Restaurants.",
+    "crumb": "Speisekarte online stellen",
+    "eyebrow": "Ratgeber · Stand November 2026",
+    "h1": "Speisekarte online stellen: So finden Gäste sie wirklich",
+    "lead": "Viele Gäste schauen vor dem Besuch auf dem Handy in die Karte. Ob sie dann kommen, hängt oft daran, wie schnell sie die Karte finden und ob sie sich gut lesen lässt. Hier sehen Sie, worauf es ankommt.",
+    "steps": [
+      {
+        "title": "Kennenlernen",
+        "text": "Wir kommen bei Ihnen vorbei oder sprechen per Telefon bzw. WhatsApp. Sie erzählen, was Ihre Gäste auf der Website finden sollen."
+      },
+      {
+        "title": "Probe-Website",
+        "text": "Wir bauen vorab eine kostenlose, unverbindliche Probe-Website mit Ihren echten Inhalten. So sehen Sie das Ergebnis, bevor Sie sich entscheiden."
+      },
+      {
+        "title": "Feinschliff",
+        "text": "Sie sagen, was geändert werden soll. Wir passen Texte, Bilder und Aufbau an, bis es stimmt. Bezahlt wird erst, wenn Ihnen die Website gefällt."
+      },
+      {
+        "title": "Live & übergeben",
+        "text": "Wir richten Domain, Hosting und SSL ein, verknüpfen die Seite mit Ihrem Google-Unternehmensprofil und übergeben alle Zugänge."
+      }
+    ],
+    "priceIntro": "Eine Website mit gut lesbarer Online-Speisekarte ist schon im Starter-Paket möglich. Was Restaurant-Websites am Markt allgemein kosten, erklärt unser <a href=\"/ratgeber/was-kostet-eine-restaurant-website\">Kosten-Ratgeber</a>.",
+    "faq": [
+      {
+        "q": "Reicht es, die Speisekarte als PDF hochzuladen?",
+        "a": "Es ist besser als nichts, aber auf dem Handy oft mühsam: Gäste müssen zoomen, große Dateien laden langsam, und Suchmaschinen können den Inhalt schlechter einordnen. Eine Karte als normaler Text auf der Website ist auf dem Handy angenehmer und leichter zu pflegen."
+      },
+      {
+        "q": "Wo sollte meine Speisekarte überall zu finden sein?",
+        "a": "Auf Ihrer eigenen Website und verlinkt in Ihrem Google-Unternehmensprofil. Dort suchen die meisten Gäste zuerst. Zusätzlich hilft ein QR-Code am Tisch oder im Fenster, der auf dieselbe Seite führt."
+      },
+      {
+        "q": "Muss ich Allergene online angeben?",
+        "a": "Für lose Ware müssen Gäste über die 14 Hauptallergene informiert werden können. Wie Sie das im Restaurant umsetzen, ist geregelt; ob und wie Sie es zusätzlich auf der Website zeigen, sollten Sie im Zweifel mit Ihrer Lebensmittelüberwachung oder Ihrem Verband klären. Eine Kennzeichnung auf der Online-Karte ist für Gäste jedenfalls hilfreich. Das ist keine Rechtsberatung."
+      },
+      {
+        "q": "Wie oft sollte ich die Online-Karte aktualisieren?",
+        "a": "Immer dann, wenn sich Gerichte oder Preise ändern. Veraltete Preise führen zu Ärger an der Kasse und schlechten Bewertungen. Am einfachsten ist eine Karte, die Sie selbst ändern können oder die jemand für Sie pflegt."
+      },
+      {
+        "q": "Kann Nexuzo meine Karte online stellen und pflegen?",
+        "a": "Ja. Wir setzen die Karte als gut lesbare Seite um und übernehmen Änderungen im Rahmen unserer Pflegepakete ab 19 € pro Monat. Sie schicken uns die neue Karte zum Beispiel per WhatsApp."
+      }
+    ],
+    "ctaTitle": "Ihre Karte, schön lesbar auf jedem Handy",
+    "ctaText": "Schicken Sie uns ein Foto Ihrer aktuellen Speisekarte. Wir zeigen Ihnen in einer kostenlosen Probe-Website, wie sie online aussehen kann.",
+    "html": "<div class=\"container prose\">\n<h2>Kurz zusammengefasst</h2>\n<ul>\n<li><strong>Als Text statt als PDF</strong>: lädt schneller, ist auf dem Handy lesbar und für Suchmaschinen verständlich.</li>\n<li><strong>Dort, wo Gäste suchen</strong>: auf der eigenen Website und verlinkt im Google-Unternehmensprofil.</li>\n<li><strong>Aktuell halten</strong>: Preise und Gerichte müssen stimmen, sonst ärgern sich Gäste.</li>\n<li><strong>QR-Code im Laden</strong>: führt auf dieselbe Seite, dann gibt es nur eine Karte zu pflegen.</li>\n</ul>\n<h2>Warum PDF-Speisekarten Gäste verlieren</h2>\n<p>Ein PDF ist schnell hochgeladen, wurde aber für Papier gemacht. Auf dem Handy müssen Gäste zoomen und hin und her wischen, große Dateien laden im Mobilnetz langsam, und manche Telefone öffnen sie in einer anderen App. Wer nur kurz schauen wollte, ob es vegetarische Gerichte gibt, gibt dann schnell auf.</p>\n<p>Eine Speisekarte als normale Webseite passt sich dagegen dem Bildschirm an. Kategorien wie Vorspeisen, Hauptgerichte und Getränke lassen sich antippen, Preise stehen direkt neben dem Gericht, und Sie können einzelne Einträge ändern, ohne jedes Mal eine neue Datei zu erstellen.</p>\n<h2>Die vier Orte für Ihre Speisekarte</h2>\n<ol>\n<li><strong>Ihre Website</strong>: die Hauptquelle. Eine eigene Unterseite, zum Beispiel <em>ihr-restaurant.de/speisekarte</em>, die überall verlinkt wird.</li>\n<li><strong>Google-Unternehmensprofil</strong>: Dort können Sie einen Link zur Speisekarte hinterlegen und Gerichte eintragen. Viele Gäste sehen Ihr Profil in der Suche oder bei Google Maps, bevor sie Ihre Website besuchen.</li>\n<li><strong>QR-Code</strong> am Tisch, im Fenster oder auf dem Flyer, der auf die Speisekarten-Seite führt.</li>\n<li><strong>Social Media</strong>: Im Instagram-Profil einfach den Link zur Speisekarte setzen statt Fotos der Karte zu posten, die schnell veralten.</li>\n</ol>\n<h2>Was auf eine gute Online-Speisekarte gehört</h2>\n<ul>\n<li><strong>Klare Kategorien</strong> und kurze, appetitliche Beschreibungen.</li>\n<li><strong>Preise</strong> direkt beim Gericht, in derselben Form wie im Laden.</li>\n<li><strong>Kennzeichnungen</strong> wie vegetarisch, vegan oder scharf, wenn Sie das anbieten.</li>\n<li><strong>Hinweis auf Allergene</strong>, zum Beispiel mit Kürzeln oder einem Satz, wo Gäste die Informationen bekommen.</li>\n<li><strong>Fotos</strong> von einigen Gerichten, nicht unbedingt von allen. Gute Handyfotos bei Tageslicht reichen für den Anfang.</li>\n<li><strong>Ein Anruf- oder WhatsApp-Knopf</strong>, damit Gäste direkt reservieren oder vorbestellen können.</li>\n</ul>\n<h2>Typische Fehler</h2>\n<ul>\n<li>Die Karte ist nur als Foto bei Instagram zu finden.</li>\n<li>Auf der Website steht eine andere Karte als im Google-Profil.</li>\n<li>Die Preise sind seit Jahren nicht angepasst.</li>\n<li>Die Speisekarten-Seite ist auf dem Handy nur über mehrere Menüs erreichbar.</li>\n</ul>\n<p>Wie eine Restaurant-Website insgesamt aufgebaut sein sollte, lesen Sie auf <a href=\"/restaurant-website-erstellen-lassen\">Restaurant-Website erstellen lassen</a>. Wie Sie Ihr Google-Profil einrichten, erklärt unser Ratgeber <a href=\"/ratgeber/google-unternehmensprofil-restaurant\">Google-Unternehmensprofil für Restaurants</a>.</p>\n</div>",
+    "article": {
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30"
+    }
+  },
+  {
+    "slug": "ratgeber/google-unternehmensprofil-restaurant",
+    "title": "Google-Unternehmensprofil für Restaurants einrichten | Ratgeber",
+    "description": "Google-Unternehmensprofil für Restaurant, Café oder Imbiss: einrichten, bestätigen, Speisekarte und Fotos hinzufügen, Bewertungen bekommen. Anleitung 2026.",
+    "crumb": "Google-Unternehmensprofil für Restaurants",
+    "eyebrow": "Ratgeber · Stand November 2026",
+    "h1": "Google-Unternehmensprofil für Restaurants: Einrichten und richtig nutzen",
+    "lead": "Wer „Restaurant in der Nähe“ sucht, sieht zuerst die Karte mit den Google-Profilen, erst danach die Websites. Ein vollständiges Profil ist deshalb für Gastronomen eines der wichtigsten Werkzeuge, um gefunden zu werden. Und es ist kostenlos.",
+    "steps": [
+      {
+        "title": "Kennenlernen",
+        "text": "Wir kommen bei Ihnen vorbei oder sprechen per Telefon bzw. WhatsApp. Sie erzählen, was Ihre Gäste auf der Website finden sollen."
+      },
+      {
+        "title": "Probe-Website",
+        "text": "Wir bauen vorab eine kostenlose, unverbindliche Probe-Website mit Ihren echten Inhalten. So sehen Sie das Ergebnis, bevor Sie sich entscheiden."
+      },
+      {
+        "title": "Feinschliff",
+        "text": "Sie sagen, was geändert werden soll. Wir passen Texte, Bilder und Aufbau an, bis es stimmt. Bezahlt wird erst, wenn Ihnen die Website gefällt."
+      },
+      {
+        "title": "Live & übergeben",
+        "text": "Wir richten Domain, Hosting und SSL ein, verknüpfen die Seite mit Ihrem Google-Unternehmensprofil und übergeben alle Zugänge."
+      }
+    ],
+    "priceIntro": "Die Verknüpfung mit Ihrem Google-Unternehmensprofil gehört bei uns zur Website dazu. Die Pakete im Überblick:",
+    "faq": [
+      {
+        "q": "Kostet das Google-Unternehmensprofil etwas?",
+        "a": "Nein. Das Profil selbst ist kostenlos. Google bietet zusätzlich bezahlte Werbung an, die Sie aber nicht brauchen, um ein Profil zu haben."
+      },
+      {
+        "q": "Warum muss ich mein Profil bestätigen?",
+        "a": "Damit Google sicher ist, dass Sie wirklich der Inhaber sind. Je nach Betrieb geschieht das zum Beispiel per Video, Telefon, E-Mail oder Postkarte. Erst nach der Bestätigung erscheinen Ihre Änderungen zuverlässig."
+      },
+      {
+        "q": "Darf ich Gäste um Bewertungen bitten?",
+        "a": "Ja, das ist erlaubt und sinnvoll. Nicht erlaubt sind Gegenleistungen für Bewertungen, vorgeschriebene Bewertungstexte oder gekaufte Bewertungen. Am einfachsten teilen Sie den Bewertungslink aus Ihrem Profil, zum Beispiel als QR-Code an der Kasse."
+      },
+      {
+        "q": "Soll ich auf schlechte Bewertungen antworten?",
+        "a": "Ja, sachlich und freundlich. Andere Gäste lesen die Antworten mit. Eine ruhige Antwort mit einem Angebot zur Klärung wirkt oft besser als die Bewertung selbst."
+      },
+      {
+        "q": "Ersetzt das Google-Profil eine eigene Website?",
+        "a": "Nein, beides ergänzt sich. Das Profil zeigt die wichtigsten Daten auf einen Blick. Auf der Website haben Sie Platz für Speisekarte, Fotos, Geschichte und Reservierung, und sie gehört Ihnen. Das Profil verlinkt auf die Website."
+      }
+    ],
+    "ctaTitle": "Profil und Website aus einer Hand",
+    "ctaText": "Wir bauen Ihre Website und verknüpfen sie mit Ihrem Google-Unternehmensprofil. Zuerst sehen Sie eine kostenlose Probe-Website.",
+    "html": "<div class=\"container prose\">\n<h2>Kurz zusammengefasst</h2>\n<ul>\n<li>Profil anlegen oder beanspruchen unter <strong>business.google.com</strong> und bestätigen.</li>\n<li>Alles ausfüllen: <strong>Kategorie, Öffnungszeiten, Telefon, Website, Speisekarte, Fotos</strong>.</li>\n<li><strong>Name, Adresse und Telefon</strong> überall gleich schreiben wie auf Ihrer Website.</li>\n<li>Regelmäßig um <strong>Bewertungen</strong> bitten und auf alle antworten.</li>\n<li>Sonderöffnungszeiten an Feiertagen eintragen, damit niemand vor verschlossener Tür steht.</li>\n</ul>\n<h2>Schritt 1: Profil anlegen oder beanspruchen</h2>\n<p>Oft existiert für ein Restaurant schon ein Eintrag, den Google oder Gäste angelegt haben. Suchen Sie bei Google Maps nach Ihrem Namen. Gibt es einen Eintrag, beanspruchen Sie ihn über „Inhaber dieses Unternehmens?“. Gibt es keinen, legen Sie unter business.google.com ein neues Profil an.</p>\n<h2>Schritt 2: Bestätigen</h2>\n<p>Google möchte sicherstellen, dass Sie der Inhaber sind. Welche Möglichkeiten angeboten werden, entscheidet Google je nach Betrieb, zum Beispiel ein kurzes Video vom Laden, ein Anruf oder eine Postkarte mit Code. Planen Sie dafür ein paar Tage ein.</p>\n<h2>Schritt 3: Vollständig ausfüllen</h2>\n<ul>\n<li><strong>Hauptkategorie</strong> möglichst genau wählen, zum Beispiel „Italienisches Restaurant“ statt nur „Restaurant“. Weitere Kategorien nur, wenn sie wirklich passen.</li>\n<li><strong>Öffnungszeiten</strong> und Sonderöffnungszeiten.</li>\n<li><strong>Telefon und Website</strong>, die Website am besten direkt mit Link zur Speisekarte.</li>\n<li><strong>Beschreibung</strong>: in wenigen Sätzen, was Ihren Laden ausmacht, ohne Werbefloskeln.</li>\n<li><strong>Merkmale</strong> wie Terrasse, vegetarische Gerichte, Lieferung oder Barrierefreiheit, wenn sie zutreffen.</li>\n</ul>\n<h2>Schritt 4: Fotos und Speisekarte</h2>\n<p>Profile mit aktuellen Fotos wirken lebendiger. Laden Sie Bilder von Gerichten, vom Gastraum und von außen hoch, damit Gäste den Eingang erkennen. Die Speisekarte verlinken Sie am besten als Seite Ihrer Website, so pflegen Sie sie nur an einer Stelle. Wie das gut gelingt, steht im Ratgeber <a href=\"/ratgeber/speisekarte-online-stellen\">Speisekarte online stellen</a>.</p>\n<h2>Schritt 5: Bewertungen bekommen und beantworten</h2>\n<p>Im Profil finden Sie unter „Um Rezensionen bitten“ einen Link und einen QR-Code. Teilen Sie ihn mit Stammgästen, legen Sie ihn an die Kasse oder auf den Kassenbon. Antworten Sie auf jede Bewertung, auf gute kurz und freundlich, auf schlechte sachlich und mit einem Angebot zur Klärung.</p>\n<h2>Die häufigsten Fehler</h2>\n<ul>\n<li>Unterschiedliche Telefonnummern oder Schreibweisen auf Profil, Website und Verzeichnissen.</li>\n<li>Keine Website hinterlegt oder ein Link, der ins Leere führt.</li>\n<li>Öffnungszeiten an Feiertagen nicht angepasst.</li>\n<li>Unbeantwortete Bewertungen, vor allem negative.</li>\n</ul>\n<p>Mehr dazu, was eine gute Restaurant-Website ausmacht, lesen Sie auf <a href=\"/restaurant-website-erstellen-lassen\">Restaurant-Website erstellen lassen</a>. Was das kostet, steht im <a href=\"/ratgeber/was-kostet-eine-restaurant-website\">Kosten-Ratgeber</a>.</p>\n<h2>Quelle</h2>\n<ul class=\"small\">\n<li>Google: <a href=\"https://support.google.com/business/\" rel=\"noopener\" target=\"_blank\">Hilfe zum Google Unternehmensprofil</a> (abgerufen am 30.11.2026)</li>\n</ul>\n</div>",
+    "article": {
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30"
+    }
   }
 ]
 

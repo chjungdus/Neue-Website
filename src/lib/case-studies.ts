@@ -142,4 +142,37 @@ export const caseStudies: Record<string, CaseStudy> = {
     ],
     related: { href: "/imbiss-doener-website", label: "Website für Imbiss, Döner und Kiosk" },
   },
+  "frittenliebe-bilk": {
+    image: "frittenliebe",
+    ausgangslage:
+      "Frittenliebe ist ein Imbiss am Kirchplatz in Düsseldorf-Bilk mit Pommes, Currywurst, Burgern und Schnitzel. Die Karte hing am Aushang im Laden, online war sie für Gäste kaum zu finden.",
+    ziel:
+      "Eine Seite, auf der Hungrige die komplette Karte mit Preisen, die Öffnungszeiten und die Telefonnummer zum Vorbestellen sofort sehen, und die bei Suchen nach Currywurst oder Frikandel in Düsseldorf auftaucht.",
+    umsetzung: [
+      {
+        title: "Die komplette Karte vom Aushang",
+        body: "Burger, Schnitzel, Würste, Pommes, vegane Gerichte, Soßen und Getränke stehen mit allen Preisen als lesbare Karte auf der Seite, sortiert nach Kategorien.",
+      },
+      {
+        title: "Anrufen und vorbestellen",
+        body: "Die Telefonnummer ist auf jeder Seite mit einem Tipp erreichbar. Gäste bestellen vor und holen am Pavillon ab.",
+      },
+      {
+        title: "Echte Bewertungen sichtbar",
+        body: "Die Google-Bewertungen des Ladens werden auf der Seite gezeigt, dazu eine eigene Bewertungsseite.",
+      },
+      {
+        title: "Eigene Seiten für Currywurst und Frikandel",
+        body: "Unterseiten zu Currywurst und Frikandel in Düsseldorf helfen, bei genau diesen Suchen gefunden zu werden. Dazu kommen Seiten zu Anfahrt, Bestellwegen und dem Team.",
+      },
+    ],
+    funktionen: [
+      "Komplette Speisekarte mit Preisen",
+      "Anruf zum Vorbestellen mit einem Tipp",
+      "Google-Bewertungen auf der Seite",
+      "Unterseiten zu Currywurst, Frikandel, Anfahrt und Über uns",
+      "Eigene Grafiken statt Stockfotos",
+    ],
+    related: { href: "/imbiss-doener-website", label: "Website für Imbiss, Döner und Kiosk" },
+  },
 }

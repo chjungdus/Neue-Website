@@ -57,4 +57,18 @@ export const mockProjects: PortfolioProject[] = [
     featured: true,
     created_at: "2026-07-09",
   },
+  {
+    id: "5",
+    title: "Frittenliebe Bilk",
+    slug: "frittenliebe-bilk",
+    description: "Imbiss am Kirchplatz in Düsseldorf-Bilk. Komplette Karte, Vorbestellung per Anruf, Seiten zu Currywurst und Frikandel.",
+    long_description:
+      "Website für einen Imbiss in Düsseldorf-Bilk mit der kompletten Speisekarte vom Aushang, Vorbestellung per Telefon, Google-Bewertungen und eigenen Seiten zu Currywurst und Frikandel.",
+    tags: ["Imbiss", "SEO", "Webdesign"],
+    client: "Frittenliebe Bilk",
+    url: "https://www.frittenliebe-bilk.de/",
+    image_url: "/referenzen/frittenliebe.webp",
+    featured: true,
+    created_at: "2026-09-22",
+  },
 ]

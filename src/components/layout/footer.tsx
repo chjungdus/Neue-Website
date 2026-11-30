@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { MapPin, Mail, MessageCircle } from "lucide-react"
+import { MapPin, Mail, MessageCircle, Phone } from "lucide-react"
 import { branchen } from "@/lib/branchen"
 
 const footerLinks = {
@@ -17,6 +17,9 @@ const footerLinks = {
     { href: "/foodtruck-website", label: "Foodtruck-Website" },
     { href: "/cafe-friseur-website", label: "Café & Friseur" },
     { href: "/ratgeber/was-kostet-eine-restaurant-website", label: "Ratgeber: Kosten" },
+    { href: "/ratgeber/speisekarte-online-stellen", label: "Ratgeber: Speisekarte online" },
+    { href: "/ratgeber/google-unternehmensprofil-restaurant", label: "Ratgeber: Google-Profil" },
+    { href: "/website-check", label: "Kostenloser Website-Check" },
   ],
   Unternehmen: [
     { href: "/portfolio", label: "Portfolio" },
@@ -64,7 +67,14 @@ export default function Footer() {
                 className="flex items-center gap-2 text-sm text-white/55 hover:text-white transition-colors"
               >
                 <MessageCircle size={14} />
-                WhatsApp &amp; Telefon: +49 176 8025 7270
+                WhatsApp: +49 176 8025 7270
+              </a>
+              <a
+                href="tel:+4917680257270"
+                className="flex items-center gap-2 text-sm text-white/55 hover:text-white transition-colors"
+              >
+                <Phone size={14} />
+                Anrufen: +49 176 8025 7270
               </a>
             </div>
             <div className="mt-6 flex items-center gap-3">
