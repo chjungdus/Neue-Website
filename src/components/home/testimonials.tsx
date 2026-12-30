@@ -4,7 +4,7 @@ import FadeIn from "@/components/ui/fade-in"
 const testimonial = {
   quote: "Seit der neuen Website werde ich täglich 2 Mal angerufen. Wir sind bis September ausgebucht.",
   name: "Limpiezas El Valle",
-  meta: "Reinigungsfirma · Burgos, Spanien",
+  meta: "Reinigungsfirma · Espinosa de los Monteros, Spanien",
   url: "https://www.limpiezas-el-valle.es/",
   image: "/referenzen/limpiezas-640.webp",
 }

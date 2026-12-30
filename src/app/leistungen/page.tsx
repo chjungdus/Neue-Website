@@ -6,6 +6,7 @@ import FadeIn from "@/components/ui/fade-in"
 
 const services = [
   {
+    id: "webdesign",
     number: "01",
     title: "Webdesign & Entwicklung",
     tagline: "Für Unternehmen, die mit ihrer Website Kunden gewinnen wollen.",
@@ -26,6 +27,7 @@ const services = [
     deliverable: "Fertige Website mit allen Zugängen bei Launch",
   },
   {
+    id: "relaunch",
     number: "02",
     title: "Website-Relaunch",
     tagline: "Für bestehende Websites, die unter ihrer eigenen Last zusammenbrechen.",
@@ -130,7 +132,7 @@ export default function LeistungenPage() {
           <div className="space-y-0 divide-y divide-[#0a0a0f]/5">
             {services.map((service, i) => (
               <FadeIn key={i} delay={i * 0.06}>
-                <div className="py-16 grid grid-cols-1 lg:grid-cols-[120px_1fr] gap-8">
+                <div id={service.id} className="scroll-mt-16 py-16 grid grid-cols-1 lg:grid-cols-[120px_1fr] gap-8">
                   <div className="shrink-0">
                     <span
                       className="text-7xl font-black leading-none select-none"

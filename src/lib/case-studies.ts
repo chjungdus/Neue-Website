@@ -51,7 +51,7 @@ export const caseStudies: Record<string, CaseStudy> = {
   "limpiezas-el-valle": {
     image: "limpiezas",
     ausgangslage:
-      "Limpiezas El Valle ist eine Reinigungsfirma in Espinosa de los Monteros in der Region Las Merindades (Burgos, Spanien). Das Einsatzgebiet umfasst mehrere Orte der Umgebung.",
+      "Limpiezas El Valle ist eine Reinigungsfirma in Espinosa de los Monteros in der Region Las Merindades (Spanien). Das Einsatzgebiet umfasst mehrere Orte der Umgebung.",
     ziel:
       "Bei Suchen nach Reinigung in den umliegenden Orten gefunden werden und Anfragen auf Spanisch, Englisch und Deutsch möglich machen.",
     umsetzung: [

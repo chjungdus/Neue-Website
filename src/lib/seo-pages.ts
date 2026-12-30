@@ -305,8 +305,8 @@ export const seoPages: SeoPage[] = [
   },
   {
     "slug": "ratgeber/was-kostet-eine-restaurant-website",
-    "title": "Was kostet eine Website für ein Restaurant? Ratgeber 2026",
-    "description": "Was kostet eine Website für ein Restaurant? Kostenspannen für Baukasten, Freelancer und Agentur, laufende Kosten und vergessene Posten im Überblick.",
+    "title": "Restaurant-Website: Was sie kostet, von 0 bis 25.000 €",
+    "description": "Was kostet eine Restaurant-Website? Baukasten 0–500 €, Freelancer 800–5.000 €, Agentur ab 2.500 €. Mit laufenden Kosten und Posten, die oft vergessen werden.",
     "crumb": "Was kostet eine Restaurant-Website?",
     "eyebrow": "Ratgeber · Stand Oktober 2026",
     "h1": "Was kostet eine Website für ein Restaurant?",

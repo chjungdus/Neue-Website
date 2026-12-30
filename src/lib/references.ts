@@ -43,8 +43,8 @@ export const references: Reference[] = [
     display: "limpiezas-el-valle.es",
     label: "Limpiezas El Valle",
     tag: "Reinigung",
-    place: "Burgos, Spanien",
-    note: "Website mit lokalem SEO für die Region Burgos.",
+    place: "Espinosa de los Monteros, Spanien",
+    note: "Website mit lokalem SEO für die Region Las Merindades.",
     featured: true,
   },
   {

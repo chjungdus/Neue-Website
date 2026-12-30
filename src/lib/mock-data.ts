@@ -19,9 +19,9 @@ export const mockProjects: PortfolioProject[] = [
     id: "2",
     title: "Limpiezas El Valle",
     slug: "limpiezas-el-valle",
-    description: "Reinigungsfirma in Burgos, Website mit lokalem SEO.",
+    description: "Reinigungsfirma in Espinosa de los Monteros, Website mit lokalem SEO.",
     long_description:
-      "Website mit starkem lokalem SEO für eine Reinigungsfirma in der Region Merindades, Burgos.",
+      "Website mit starkem lokalem SEO für eine Reinigungsfirma in der Region Las Merindades.",
     tags: ["Reinigung", "SEO", "Webdesign"],
     client: "Limpiezas El Valle",
     url: "https://limpiezas-el-valle.es/",

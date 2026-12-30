@@ -111,7 +111,7 @@ export const branchen: Branche[] = [
     referenceImages: ["limpiezas"],
     quote: {
       text: "Seit der neuen Website werde ich täglich 2 Mal angerufen. Wir sind bis September ausgebucht.",
-      source: "Limpiezas El Valle, Reinigungsfirma in Burgos, Spanien",
+      source: "Limpiezas El Valle, Reinigungsfirma in Espinosa de los Monteros, Spanien",
     },
     packageHint:
       "Für eine Reinigungsfirma empfehlen wir Pro ab 399 €: Dort sind mehrere Leistungsseiten und das umfassende SEO-Paket für Ihre Region enthalten.",

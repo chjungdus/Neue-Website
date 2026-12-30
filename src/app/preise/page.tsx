@@ -98,7 +98,8 @@ export default function PreisePage() {
             {packages.map((pkg) => (
               <div
                 key={pkg.id}
-                className={`rounded-2xl p-7 sm:p-8 xl:p-7 flex flex-col relative ${
+                id={pkg.id}
+                className={`scroll-mt-20 rounded-2xl p-7 sm:p-8 xl:p-7 flex flex-col relative ${
                   pkg.highlight
                     ? "bg-[#0066FF] shadow-xl shadow-[#0066FF]/15"
                     : "bg-white border border-[#0a0a0f]/10"

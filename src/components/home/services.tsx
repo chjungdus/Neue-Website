@@ -20,8 +20,8 @@ const services = [
     title: "Gefunden werden",
     body: "Damit Kunden aus Ihrer Gegend Sie finden, wenn sie nach Ihrer Leistung suchen.",
     points: ["Technisches SEO inklusive", "Schnelle Ladezeiten", "Texte, die Google versteht", "Fürs Handy optimiert"],
-    href: "/leistungen#seo",
-    cta: "Mehr zu SEO",
+    href: "/website-check",
+    cta: "Website kostenlos prüfen",
   },
   {
     art: BookingSlots,

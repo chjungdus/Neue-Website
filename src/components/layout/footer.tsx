@@ -5,9 +5,8 @@ import { branchen } from "@/lib/branchen"
 const footerLinks = {
   Leistungen: [
     { href: "/webdesign-duesseldorf", label: "Webdesign Düsseldorf" },
-    { href: "/leistungen#webdesign", label: "Webdesign" },
-    { href: "/leistungen#entwicklung", label: "Entwicklung" },
-    { href: "/leistungen#seo", label: "SEO & Sichtbarkeit" },
+    { href: "/leistungen#webdesign", label: "Webdesign & Entwicklung" },
+    { href: "/leistungen#relaunch", label: "Website-Relaunch" },
     ...branchen.map((b) => ({ href: `/webdesign/${b.slug}`, label: `Websites für ${b.name}` })),
   ],
   Branchen: [
